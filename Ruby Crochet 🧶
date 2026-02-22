@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ruby Crochet</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fde6ef;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #c2185b;
+    }
+    .info {
+      background: white;
+      border-radius: 18px;
+      padding: 16px;
+      margin: 20px 0;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    }
+    .info h2 {
+      text-align: center;
+      color: #c2185b;
+      margin-bottom: 10px;
+    }
+    .info ul {
+      list-style: none;
+      padding: 0;
+    }
+    .info li {
+      padding: 6px 0;
+      font-size: 15px;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Ruby Crochet 🌸</h1>
+
+<div class="info">
+  <h2>Información de Tienda</h2>
+  <ul>
+    <li>🛍️ Tienda en línea</li>
+    <li>🚚 Envíos a nivel nacional 🌎</li>
+    <li>🎨 Pedidos personalizados</li>
+    <li>💳 Pagos: Efectivo o transferencia</li>
+    <li>📍 Ubicación: Pasto</li>
+  </ul>
+</div>
+
+</body>
+</html>
